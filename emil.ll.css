@@ -1,0 +1,120 @@
+body {
+    margin:0;
+    font-family: Arial;
+    background-color: #f0f3fa;
+    color: #333;
+}
+header{
+    background-color: #5146a5;
+    color:white;
+    text-align: center;
+    padding: 30px;
+}
+header h1{
+    color:#ffe28a;
+    font-size: 10px;
+    text-align: center;
+}
+header p{
+    margin: 10px;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+}
+nav{
+    background-color: #7569c9;
+    text-align: center;
+    padding: 18px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover{
+    color:#ffe28a;
+}
+.home{
+    text-align: center;
+    padding: 55px;
+    background-color: #e3e7ff;
+}
+.home h2{
+    color: #5146a5;
+    font-size: 30px;
+}
+.home p{
+    font-size: 18px;
+}
+.portfolio{
+    text-align: center;
+    padding: 35px;
+}
+.portfolio h2 {
+    color: #5146a5;
+}
+.portfolio img{
+    width: 250px;
+    height: 180px;
+    margin: 10px;
+    border-radius: 12px;
+    border: 3px solid white;
+}
+.services {
+    text-align: center;
+    padding: 35px;
+    background-color: #e3e7ff;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card{
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+
+    
+}
+.card h3{
+    color: #7569c9;
+}
+.card:hover{
+    background-color: #fff4d6;
+}
+.contact{
+    text-align: center;
+    padding: 35px;
+}
+.contact h2{
+    color: #5146a5;
+}
+input, textarea {
+    padding: 12px;
+    margin: 8px;
+    width: 250px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+button {
+    background-color: #5146a5;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor:pointer;
+}
+button:hover{
+    background-color: #7569c9;
+}
+footer{
+    background-color: #5146a5;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+h1{text-align: center !important;}
+header p{text-align: center !important;}
